@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+rdkit
+xgboost
+scipy
+torch
+fair-esm
+torch_geometric
+matplotlib

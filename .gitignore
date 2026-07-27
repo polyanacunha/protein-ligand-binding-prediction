@@ -1,0 +1,20 @@
+# Virtual environments
+dta-env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated artifacts (rebuilt by the scripts)
+*.pkl
+davis.csv
+molecula.png
+
+# Notebooks / editors
+.ipynb_checkpoints/
+Untitled.ipynb
+
+# OS
+.DS_Store
